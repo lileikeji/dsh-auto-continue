@@ -1,0 +1,4 @@
+# dsh-auto-continue bundle layer: client-only plugin (dsh.client without a host row).
+- insert:
+    - id: auto-continue
+      name: dsh-auto-continue
